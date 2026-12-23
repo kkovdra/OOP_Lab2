@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Task1_MyMatrix", "Task1_MyMatrix\Task1_MyMatrix.csproj", "{0A48A7F6-7674-4509-A65E-1CA56FBFEF24}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Task2_MyTime", "Task2_MyTime\Task2_MyTime.csproj", "{330CDDB8-5E1F-40C8-B751-9BA84C3979EB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0A48A7F6-7674-4509-A65E-1CA56FBFEF24}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0A48A7F6-7674-4509-A65E-1CA56FBFEF24}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0A48A7F6-7674-4509-A65E-1CA56FBFEF24}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0A48A7F6-7674-4509-A65E-1CA56FBFEF24}.Release|Any CPU.Build.0 = Release|Any CPU
+		{330CDDB8-5E1F-40C8-B751-9BA84C3979EB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{330CDDB8-5E1F-40C8-B751-9BA84C3979EB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{330CDDB8-5E1F-40C8-B751-9BA84C3979EB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{330CDDB8-5E1F-40C8-B751-9BA84C3979EB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
